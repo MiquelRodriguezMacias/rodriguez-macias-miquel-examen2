@@ -65,3 +65,44 @@ body {
   background-color: var(--fosc);
   color: white;
 }
+
+.capcalera {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.peu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .capcalera {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .peu {
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+  }
+}
