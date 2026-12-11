@@ -29,10 +29,14 @@ body {
   padding: 16px;
   display: grid;
   gap: 16px;
-}
-
-.pagina a{
-    color: white;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "cap"
+    "estrena"
+    "cartellera"
+    "horaris"
+    "oferta"
+    "peu";
 }
 
 .pagina > * {
@@ -43,27 +47,33 @@ body {
 .capcalera {
   background-color: var(--blau);
   color: white;
+  grid-area: cap;
 }
 
 .estrena {
   background-color: var(--taronja);
+  grid-area: estrena;
 }
 
 .cartellera {
   background-color: var(--blau-clar);
+  grid-area: cartellera;
 }
 
 .horaris {
   background-color: var(--groc);
+  grid-area: horaris;
 }
 
 .oferta {
   background-color: var(--verd);
+  grid-area: oferta;
 }
 
 .peu {
   background-color: var(--fosc);
   color: white;
+  grid-area: peu;
 }
 
 .capcalera {
@@ -93,6 +103,22 @@ body {
   align-items: center;
 }
 
+.pelis {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.peli {
+  background-color: white;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+img {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   .capcalera {
     flex-direction: row;
@@ -104,5 +130,39 @@ body {
     flex-direction: row;
     justify-content: center;
     gap: 32px;
+  }
+
+  .pagina {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "cap cap"
+      "estrena estrena"
+      "cartellera cartellera"
+      "horaris oferta"
+      "peu peu";
+  }
+
+  .pelis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .peli.destacada {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 992px) {
+  .pagina {
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas:
+      "cap cap"
+      "estrena estrena"
+      "cartellera horaris"
+      "cartellera oferta"
+      "peu peu";
+  }
+
+  .pelis {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
