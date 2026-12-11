@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  margin: 0;
+  font-size: 1.6rem;
+  background-color: var(--fons);
+  font-family: sans-serif;
+}
+
+:root {
+  --fosc: #1f2a36;
+  --blau: #2b4c7e;
+  --blau-clar: #c7e8f3;
+  --groc: #f4d35e;
+  --taronja: #ee964b;
+  --verd: #9bc53d;
+  --fons: #eef1f5;
+}
+
+.pagina {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.pagina a{
+    color: white;
+}
+
+.pagina > * {
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.capcalera {
+  background-color: var(--blau);
+  color: white;
+}
+
+.estrena {
+  background-color: var(--taronja);
+}
+
+.cartellera {
+  background-color: var(--blau-clar);
+}
+
+.horaris {
+  background-color: var(--groc);
+}
+
+.oferta {
+  background-color: var(--verd);
+}
+
+.peu {
+  background-color: var(--fosc);
+  color: white;
+}
